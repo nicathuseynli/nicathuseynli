@@ -15,8 +15,8 @@ I am building practical skills in security operations, incident response, and se
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| Security monitoring homelab | Wazuh, endpoint logs, incident triage | In progress |
-| Security+ learning journal | Original notes, practical exercises, lessons learned | In progress |
+| [Security monitoring homelab](https://github.com/nicathuseynli/soc-monitoring-homelab) | Wazuh, endpoint logs, incident triage | In progress |
+| [Security+ learning journal](https://github.com/nicathuseynli/security-plus-learning-journal) | Original notes, practical exercises, lessons learned | In progress |
 | Network traffic investigations | Packet captures, analysis, reporting | Planned |
 | Web and API security lab | Authentication, vulnerability analysis, remediation | Planned |
 
