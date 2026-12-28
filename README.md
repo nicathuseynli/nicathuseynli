@@ -11,16 +11,16 @@ I am building practical skills in security operations, incident response, and se
 - **Security engineering:** REST API security, authentication, and defensive automation.
 - **Professional development:** CompTIA Security+ preparation and hands-on practice through TryHackMe.
 
-## Portfolio roadmap
+## Cybersecurity portfolio
 
 | Project | Focus | Status |
 | --- | --- | --- |
 | [Security monitoring homelab](https://github.com/nicathuseynli/soc-monitoring-homelab) | Wazuh, endpoint logs, incident triage | In progress |
 | [Security+ learning journal](https://github.com/nicathuseynli/security-plus-learning-journal) | Original notes, practical exercises, lessons learned | In progress |
-| Network traffic investigations | Packet captures, analysis, reporting | Planned |
-| Web and API security lab | Authentication, vulnerability analysis, remediation | Planned |
+| [Network traffic investigations](https://github.com/nicathuseynli/network-traffic-investigations) | Wireshark/tshark, DNS and TCP case analysis | Scoped, casework pending |
+| [Web and API security lab](https://github.com/nicathuseynli/web-api-security-lab) | ASP.NET Core, OWASP, remediation and regression tests | Design and test plan |
 
-I document reproducible exercises, findings, limitations, and improvements as I progress. Security testing is limited to authorized environments.
+Each project has a technical scope, practical milestones and evidence criteria. I will publish reproducible exercises, findings, limitations and improvements as I validate them. Security testing is limited to authorized environments.
 
 ## Technical background
 
